@@ -126,7 +126,7 @@ children.</p>
 <p>We may update this policy; the effective date above will change accordingly.</p>
 
 <h2>Contact</h2>
-<p>Questions: <strong>REPLACE_WITH_YOUR_CONTACT_EMAIL</strong></p>
+<p>Questions: <strong>krsna.thecoder@gmail.com</strong></p>
 </body>
 </html>
 """

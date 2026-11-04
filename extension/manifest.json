@@ -10,8 +10,7 @@
     "sidePanel"
   ],
   "host_permissions": [
-    "https://*/*",
-    "http://localhost:8000/*"
+    "https://*/*"
   ],
   "background": {
     "service_worker": "background.js",
