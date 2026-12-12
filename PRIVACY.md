@@ -101,4 +101,4 @@ Material changes will be reflected in the extension listing.
 
 ## Contact
 
-Questions about this policy: **krsna.thecoder@gmail.com**
+Questions about this policy: **a.purwa220@gmail.com**
